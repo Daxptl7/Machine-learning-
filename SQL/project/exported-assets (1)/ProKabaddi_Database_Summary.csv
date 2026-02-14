@@ -1,0 +1,28 @@
+Table_Name,Category,Innovation_Level,Estimated_Records
+Stadium,Core,Enhanced,50
+Season,Core,Enhanced,15
+Team,Core,Enhanced,12
+Coach,Core,Enhanced,15
+Player,Core,Enhanced,300
+Match,Core,Enhanced,500
+Referee,Core,Enhanced,25
+TeamStats,Core,Enhanced,180
+PlayerStats,Core,Enhanced,6000
+Sponsorship,Core,Enhanced,100
+BiometricData,Biometric,New,15000
+PlayerHealth,Biometric,New,1500
+InjuryHistory,Injury Prediction,New,200
+RiskAssessment,Injury Prediction,New,1000
+MovementAnalysis,Injury Prediction,New,8000
+TouchEvents,Touch Detection,New,3000
+SensorData,Touch Detection,New,1500
+DigitalReferee,Touch Detection,New,800
+FanEngagement,Fan Analytics,New,2000
+SocialMetrics,Fan Analytics,New,1000
+ViewerAnalytics,Fan Analytics,New,500
+PerformancePrediction,Performance Prediction,New,1500
+TrainingMetrics,Performance Prediction,New,2000
+GameTheoryModel,Performance Prediction,New,200
+NutritionLog,Nutrition/Recovery,New,3000
+RecoveryMetrics,Nutrition/Recovery,New,1500
+WellnessIndex,Nutrition/Recovery,New,1500

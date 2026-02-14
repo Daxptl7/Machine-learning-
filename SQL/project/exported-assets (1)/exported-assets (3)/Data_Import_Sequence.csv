@@ -1,0 +1,12 @@
+Part,Category,Records,Tables,File
+Part 1,Core Tables,67,5,PKL_Data_Insert_Part1_Core.sql
+Part 2,Players,300,1,PKL_Data_Insert_Part2_Players.sql
+Part 3,Matches,500,1,PKL_Data_Insert_Part3_Matches.sql
+Part 4,Statistics,6500,1,PKL_Data_Insert_Part4_PlayerStats.sql
+Part 5,Team Stats,160,2,PKL_Data_Insert_Part5_TeamStats_Sponsorship.sql
+Part 6,Biometric,3500,2,PKL_Data_Insert_Part6_Biometric_Health.sql
+Part 7,Injury Predict,2100,3,PKL_Data_Insert_Part7_Injury_Prediction.sql
+Part 8,Touch Detect,3400,3,PKL_Data_Insert_Part8_Touch_Detection.sql
+Part 9,Fan Analytics,2850,3,PKL_Data_Insert_Part9_Fan_Analytics.sql
+Part 10,Performance,3300,3,PKL_Data_Insert_Part10_Performance_Prediction.sql
+Part 11,Nutrition,4700,3,PKL_Data_Insert_Part11_Nutrition_Recovery_FINAL.sql
